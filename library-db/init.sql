@@ -1,0 +1,1 @@
+-- Students must write SQL schema and insert statements here
